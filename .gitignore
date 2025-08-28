@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+
+# Packaging/build artifacts
+dist/
+deb_dist/
+build/
+*.egg-info/
+sysreport.egg-info/
+*.tar.gz
+*.deb
+*.buildinfo
+*.changes
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
